@@ -1,0 +1,37 @@
+---
+import { Network, Sprout, Handshake, Megaphone, Microscope, HeartPulse, Eye } from 'lucide-astro';
+const { goals = false } = Astro.props;
+const areas = goals ? [
+  {icon:Microscope, title:'Research', copy:'Accelerating biomedical research and the development of effective treatments.'},
+  {icon:HeartPulse, title:'Care', copy:'Ensuring access to appropriate, evidence-based healthcare worldwide.'},
+  {icon:Eye, title:'Recognition', copy:'Ending stigma, neglect and discrimination against people with ME/CFS.'},
+] : [
+  {icon:Network, title:'Connect', copy:'We introduce advocates to local groups and to people facing the same challenges abroad.', link:'/network/'},
+  {icon:Sprout, title:'Empower', copy:'We help people take the first steps towards a local initiative or patient organisation.', link:'/contact/?topic=start'},
+  {icon:Handshake, title:'Collaborate', copy:'We share templates, tactics and lessons that groups can adapt to their own communities.', link:'/contact/?topic=resource'},
+  {icon:Megaphone, title:'Mobilise', copy:'We bring local voices together in international campaigns for research, care and recognition.', link:'/campaigns/'},
+];
+---
+<section class="wrap section pillars">
+  <h2 class="display">{goals ? 'What we fight for' : 'What we do'}</h2>
+  <div class:list={['areas', {goals}]}>
+    {areas.map(({icon:Icon,title,copy,link}) => (
+      <div>
+        <Icon size={42} strokeWidth={1.7} aria-hidden="true"/>
+        <h3>{link ? <a href={link}>{title} <span aria-hidden="true">↗</span></a> : title}</h3>
+        <p class="copy">{copy}</p>
+      </div>
+    ))}
+  </div>
+</section>
+<style>
+  .pillars {border-top:1px solid var(--border)}
+  .areas {display:grid; grid-template-columns:repeat(4,1fr); gap:2.5rem; margin-top:3rem}
+  .areas.goals {grid-template-columns:repeat(3,1fr)}
+  .areas :global(svg),span {color:rgb(var(--accent))}
+  h3 {margin:1.25rem 0 .65rem; font-weight:700; font-size:clamp(1.55rem,2vw,2rem); letter-spacing:-.04em}
+  a:hover {text-decoration:underline}
+  span {font-weight:500; font-size:.78em}
+  @media(max-width:62rem){.areas {grid-template-columns:repeat(2,1fr)}}
+  @media(max-width:42rem){.areas,.areas.goals {grid-template-columns:1fr}}
+</style>

@@ -1,0 +1,31 @@
+---
+import { Image } from 'astro:assets';
+import protest from '../assets/og-default.jpg';
+---
+<section class="wrap section split mission" id="mission">
+  <div class="picture">
+    <Image src={protest} alt="Protesters holding signs calling for research and an end to silence."
+      widths={[480, 768, 1080]} sizes="(max-width:880px) 90vw, 42vw" loading="lazy" />
+  </div>
+  <div>
+    <p class="eyebrow">Our mission</p>
+    <h2 class="display">A global crisis demands a global movement.</h2>
+    <div class="copy">
+      <p>For decades, people living with ME/CFS have been neglected by healthcare systems, governments and society.</p>
+      <p>While advocates around the world are fighting for change, too many are fighting alone.</p>
+      <p>We believe that by connecting people, sharing knowledge and empowering local movements, we can build a stronger global voice for everyone affected by ME/CFS.</p>
+      <p><strong>No country should be left behind. No patient should be forgotten.</strong></p>
+    </div>
+  </div>
+</section>
+<style>
+  .mission {align-items:stretch}
+  .copy {margin-top:1.6rem}
+  .picture {position:relative}
+  .picture img {position:absolute; width:100%; height:100%; object-fit:cover; object-position:45% center; filter:grayscale(1) contrast(1.1)}
+  .picture::after {content:""; position:absolute; top:-.85rem; right:-1.6rem; transform:rotate(12deg); width:29%; height:2.8rem; background:rgb(var(--black)); clip-path:polygon(0 0,100% 0,98% 20%,100% 33%,99% 64%,100% 80%,98% 100%,0 100%,1% 73%,0 52%,2% 37%)}
+  @media(max-width:55rem){
+    .picture {aspect-ratio:1.48}
+    .picture::after {right:-.7rem; height:2rem}
+  }
+</style>

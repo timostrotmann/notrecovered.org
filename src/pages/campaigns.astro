@@ -1,0 +1,42 @@
+---
+import { ArrowUpRight, ArrowRight } from 'lucide-astro';
+import SiteLayout from '../layouts/SiteLayout.astro';
+const campaigns = [
+  {location:'Worldwide', title:'World ME Day', body:'The World ME Alliance brings communities together on 12 May. Explore its educational materials, choose a resource in your language and share it with a healthcare professional.', link:'https://worldmealliance.org/worldmeday/', action:'Visit World ME Day'},
+  {location:'Germany', title:'Empty wheelchairs in Berlin', body:'Nicht Genesen brought wheelchairs to the German parliament to represent people unable to attend. For a local action, invite people to contribute a message from home and agree on how it can be displayed.', link:'https://nichtgenesen.org/news/', action:'See the actions in Germany (German)'},
+  {location:'Netherlands', title:'Het PAIS Protest', body:'Niet Hersteld brought people affected by post-acute infection syndromes together for a national protest. Explore how the organisers included people online and made material available to policymakers.', link:'https://www.hetpaisprotest.nl/', action:'Explore the campaign (Dutch)'},
+  {location:'Austria', title:'Charity flea market in Vienna', body:'On 10 October 2026, former classmates marked their 20-year school reunion with a flea market. Friends donated items to sell, and the proceeds went to the WE&ME Foundation for ME/CFS research.', link:'https://www.weandmecfs.org/charity-flea-market/', action:'Read about the WE&ME fundraiser'},
+  {location:'Germany', title:'#LiegendDemo', body:'In cities across Germany, people lie down in public squares to draw attention to life with ME/CFS. Organisers have used livestreams and video calls so people who are bedbound can take part from home.', link:'https://liegenddemo.de/', action:'Explore #LiegendDemo (German)'},
+  {location:'United Kingdom', title:'Write to your MP', body:'Not Recovered UK offers a letter for constituents to send to their Member of Parliament. Adapt it with a local example and check the request against current policy before sending.', link:'https://www.notrecovereduk.org/mpletter', action:'Read the UK letter'},
+];
+---
+<SiteLayout title="Campaigns | NOT Recovered" description="Explore international ME/CFS campaigns and learn from local actions.">
+  <main id="content" tabindex="-1">
+    <div class="wrap page-intro">
+      <p class="eyebrow">Campaigns</p>
+      <h1 class="page-title">Action across borders.</h1>
+      <p class="lead">Explore international campaigns and past local actions. Follow each organiser’s link for updates or adapt an idea for your community.</p>
+    </div>
+    <section class="wrap campaigns" aria-label="Campaign examples">
+      {campaigns.map(({location,title,body,link,action}) =>
+        <article>
+          <p class="eyebrow">{location}</p>
+          <h2>{title}</h2>
+          <p class="copy">{body}</p>
+          <a class="text-link" href={link}>{action} <ArrowUpRight size={19}/></a>
+        </article>
+      )}
+    </section>
+    <div class="wrap actions">
+      <a class="button" href="/contact/?topic=campaign">Share a campaign <ArrowRight size={18}/></a>
+    </div>
+  </main>
+</SiteLayout>
+<style>
+  .campaigns {display:grid; grid-template-columns:1fr 1fr; column-gap:7%}
+  article {border-top:1px solid var(--border); padding:2.5rem 0; display:flex; flex-direction:column; align-items:start}
+  h2 {font-size:clamp(1.75rem,2.7vw,2.75rem); line-height:1.12; font-weight:700; letter-spacing:-.04em; margin:1.4rem 0 1rem}
+  .copy {margin-bottom:1.2rem; flex:1}
+  .actions {margin-bottom:var(--spacing-section); gap:1.8rem}
+  @media(max-width:48rem){.campaigns {grid-template-columns:1fr}}
+</style>

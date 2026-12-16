@@ -1,0 +1,81 @@
+// Regional markers are illustrative centroids, in degrees [longitude, latitude].
+export const regions = {
+  Africa: [25, -28],
+  Asia: [93, 35],
+  Europe: [12, 50],
+  'North America': [-102, 47],
+  'South America': [-51, -12],
+  Oceania: [135, -25],
+};
+
+type Organisation = {
+  region: keyof typeof regions | 'Worldwide';
+  country?: string;
+  name: string;
+  url: string;
+  countryGroup?: boolean;
+};
+
+// Only mark confirmed NOT Recovered groups. External listings do not imply affiliation.
+export const organisations: Organisation[] = [
+  { region: 'Worldwide', name: 'World ME Alliance', url: 'https://worldmealliance.org/' },
+  { region: 'Europe', name: 'European ME Alliance', url: 'https://europeanmealliance.org/' },
+  { region: 'Worldwide', name: 'CrunchME', url: 'https://crunchme.org/' },
+  { region: 'Oceania', country: 'Australia', name: 'Emerge Australia', url: 'https://www.emerge.org.au/' },
+  { region: 'Oceania', country: 'Australia', name: 'ME/CFS Australia', url: 'https://mecfs.org.au/' },
+  { region: 'Europe', country: 'Austria', name: 'Österreichische Gesellschaft für ME/CFS', url: 'https://mecfs.at/' },
+  { region: 'Europe', country: 'Belgium', name: 'Not Recovered Belgium', url: 'https://www.notrecoveredbelgium.be/', countryGroup: true },
+  { region: 'Europe', country: 'Belgium', name: '12ME', url: 'https://12me.be/' },
+  { region: 'Europe', country: 'Belgium', name: 'Millions Missing Belgique', url: 'https://www.millionsmissingbelgique.com/' },
+  { region: 'South America', country: 'Brazil', name: 'ABEMDIS', url: 'https://abemdis.org.br/' },
+  { region: 'South America', country: 'Brazil', name: 'Aliança Millions Missing Brasil', url: 'https://www.ammbrasil.com.br/' },
+  { region: 'Europe', country: 'Bulgaria', name: 'ME/CFS Bulgaria', url: 'https://opencollective.com/meshu-bulgariya' },
+  { region: 'North America', country: 'Canada', name: 'Association québécoise de l’encéphalomyélite myalgique (AQEM)', url: 'https://www.aqem.ca/' },
+  { region: 'North America', country: 'Canada', name: 'ME/FM Society of BC', url: 'https://www.mefm.bc.ca/' },
+  { region: 'North America', country: 'Canada', name: 'Millions Missing Canada', url: 'https://worldmealliance.org/2022/08/millions-missing-canada/' },
+  { region: 'Europe', country: 'Croatia', name: 'ME, disautonomija i fibromialgija', url: 'https://mdf.hr/' },
+  { region: 'Europe', country: 'Czechia', name: 'Nadační fond Neúnavní', url: 'https://neunavni.cz/' },
+  { region: 'Europe', country: 'Denmark', name: 'ME Foreningen', url: 'https://me-foreningen.dk/om-os/' },
+  { region: 'Europe', country: 'Finland', name: 'Suomen ME/CFS-yhdistys (SMEY)', url: 'https://www.smey.fi/' },
+  { region: 'Europe', country: 'France', name: 'Millions Missing France', url: 'https://millionsmissing.fr/' },
+  { region: 'Europe', country: 'Germany', name: 'Nicht Genesen', url: 'https://nichtgenesen.org/', countryGroup: true },
+  { region: 'Europe', country: 'Germany', name: 'Deutsche Gesellschaft für ME/CFS', url: 'https://www.mecfs.de/' },
+  { region: 'Europe', country: 'Germany', name: 'Elterninitiative für ME/CFS-kranke Kinder und Jugendliche e.V.', url: 'https://eimecfs.de/' },
+  { region: 'Europe', country: 'Germany', name: 'Fatigatio e.V. – Bundesverband ME/CFS', url: 'https://www.fatigatio.de/' },
+  { region: 'Europe', country: 'Germany', name: 'Initiative #LiegendDemo', url: 'https://liegenddemo.de/' },
+  { region: 'Europe', country: 'Germany', name: '#MillionsMissing Deutschland', url: 'https://www.millionsmissing.de/' },
+  { region: 'Europe', country: 'Germany', name: 'NichtGenesenKids e.V.', url: 'https://nichtgenesenkids.de/' },
+  { region: 'Europe', country: 'Iceland', name: 'ME félag Íslands', url: 'https://mefelag.is/' },
+  { region: 'Europe', country: 'Ireland', name: 'Irish ME/CFS Association', url: 'https://irishmecfs.org/' },
+  { region: 'Asia', country: 'Israel', name: 'ME/CFS Israel', url: 'https://www.mecfsisrael.org/' },
+  { region: 'Europe', country: 'Italy', name: 'CFS/ME Associazione Italiana OdV', url: 'https://stanchezzacronica.it/' },
+  { region: 'Europe', country: 'Italy', name: 'CFS/ME – Organizzazione di Volontariato', url: 'https://www.cfsme.it/' },
+  { region: 'Asia', country: 'Japan', name: 'Japan ME Association', url: 'https://mecfsjapan.com/' },
+  { region: 'Asia', country: 'Japan', name: 'ME/CFS Support Network', url: 'https://mecfsnet.com/' },
+  { region: 'North America', country: 'Mexico', name: 'Millions Missing Mexico', url: 'https://worldmealliance.org/2023/04/millions-missing-mexico/' },
+  { region: 'Europe', country: 'Netherlands', name: 'Niet Hersteld', url: 'https://www.hetpaisprotest.nl/', countryGroup: true },
+  { region: 'Europe', country: 'Netherlands', name: 'MECVS Nederland', url: 'https://mecvs.nl/' },
+  { region: 'Europe', country: 'Netherlands', name: 'ME/cvs Vereniging', url: 'https://me-cvsvereniging.nl/' },
+  { region: 'Europe', country: 'Netherlands', name: 'Steungroep ME en Arbeidsongeschiktheid', url: 'https://www.steungroep.nl/' },
+  { region: 'Oceania', country: 'New Zealand', name: 'ANZMES Charitable Trust', url: 'https://anzmes.org.nz/' },
+  { region: 'Oceania', country: 'New Zealand', name: 'ME Support', url: 'https://www.mesupport.org.nz/' },
+  { region: 'Europe', country: 'Norway', name: 'Norges ME-forening', url: 'https://www.me-foreningen.no/' },
+  { region: 'Europe', country: 'Portugal', name: 'Aliança Millions Missing', url: 'https://aliancamillionsmissing.org/' },
+  { region: 'Europe', country: 'Serbia', name: 'Association of People with Chronic Fatigue Syndrome in Serbia', url: 'https://europeanmealliance.org/emeaserbia.shtml' },
+  { region: 'Europe', country: 'Slovenia', name: 'Društvo bolnikov Zebra', url: 'https://www.drustvobolnikovzebra.si/' },
+  { region: 'Africa', country: 'South Africa', name: 'ME CFS Foundation South Africa', url: 'https://mecfssa.org/' },
+  { region: 'Europe', country: 'Spain', name: 'Asociación de Personas con Encefalomielitis Miálgica (PEM)', url: 'https://www.ongpem.org/' },
+  { region: 'Europe', country: 'Spain', name: 'CONFESQ', url: 'https://confesq.org/?page_id=25415' },
+  { region: 'Asia', country: 'Sri Lanka', name: 'Sahana South Asia', url: 'https://sahanasa.wordpress.com/about/' },
+  { region: 'Europe', country: 'Sweden', name: 'Riksförbundet för ME-patienter (RME)', url: 'https://rme.nu/' },
+  { region: 'Europe', country: 'Switzerland', name: 'ME/CFS Verein Schweiz', url: 'https://www.mecfs.ch/' },
+  { region: 'Europe', country: 'Switzerland', name: 'Schweizerische Gesellschaft für ME & CFS', url: 'https://sgme.ch/ueber/' },
+  { region: 'Europe', country: 'United Kingdom', name: 'Not Recovered UK', url: 'https://www.notrecovereduk.org/', countryGroup: true },
+  { region: 'Europe', country: 'United Kingdom', name: '25% ME Group', url: 'https://25megroup.org/' },
+  { region: 'Europe', country: 'United Kingdom', name: 'Action for ME', url: 'https://www.actionforme.org.uk/' },
+  { region: 'Europe', country: 'United Kingdom', name: 'ME Research UK', url: 'https://www.meresearch.org.uk/' },
+  { region: 'Europe', country: 'United Kingdom', name: 'The ME Association', url: 'https://meassociation.org.uk/' },
+  { region: 'North America', country: 'United States', name: 'American ME and CFS Society', url: 'https://ammes.org/' },
+  { region: 'North America', country: 'United States', name: '#MEAction USA', url: 'https://www.meaction.net/state-chapters' },
+  { region: 'North America', country: 'United States', name: 'Solve M.E.', url: 'https://solvecfs.org/' },
+];

@@ -1,29 +1,19 @@
-# notrecovered.org
+# NOT Recovered
 
-Public website for the Not Recovered movement. Built with Astro and Tailwind CSS and includes multilingual pages (EN/DE), a news section, and content pages about PAIS/IACC.
-
-## Structure
-
-- Pages: `src/pages` (localized routes under `src/pages/en` and `src/pages/de`)
-- Layouts: `src/layouts`
-- Shared UI: `src/components`
-- Blog/News content: `src/content/blog` (Markdown/MDX)
-- Global styles: `src/styles/global.css`
+English-language ME/CFS advocacy site built with Astro and Tailwind CSS. GitHub Pages serves the static build.
 
 ## Development
 
-- Install: `npm install`
-- Run: `npm run dev`
-- Build: `npm run build`
-- Preview: `npm run preview`
+Run `npm ci`, then `npm run dev`. Use `npm run build` and `npm run preview` to check the static site.
+
+## Maintaining the site
+
+- Edit the organisation directory in `src/data/network.ts`. Keep countries in alphabetical order and reserve `countryGroup` for confirmed NOT Recovered groups. Check each group’s own site and use a public profile from the [World ME Alliance](https://worldmealliance.org/about-us/our-members/) or [European ME Alliance](https://europeanmealliance.org/aboutus.shtml) when a direct link is unavailable.
+- Edit downloadable guides and templates in `src/data/resources.ts`. Each unique slug generates a text file at `/resources/<slug>.txt`.
+- Edit campaign examples in `src/pages/campaigns.astro`. The form in `src/pages/contact.astro` uses the existing Formspree endpoint.
+- Publish news in `src/content/blog/en`. Only English posts are built. Former language-prefixed URLs redirect to the root routes, and both legacy RSS endpoints serve the same English feed.
+- Run `node scripts/maps.mjs` to regenerate the static globe and map from Natural Earth land data distributed by `world-atlas`. The globe is illustrative. The directory uses regional markers and a text alternative.
 
 ## Contributing
 
-Contributions are welcome. If you want to improve content, accessibility, or translations, please open a pull request or issue.
-
-## Development
-
-- Install: `npm install`
-- Run: `npm run dev`
-- Build: `npm run build`
-- Preview: `npm run preview`
+Please open a pull request or issue to suggest content, design or accessibility improvements.

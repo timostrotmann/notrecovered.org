@@ -1,19 +1,5 @@
 ---
-interface Props {
-	date: Date;
-	locale?: 'en' | 'de';
-}
-
-const { date, locale = 'en' } = Astro.props as Props;
-const localeTag = locale === 'de' ? 'de-DE' : 'en-US';
+interface Props { date: Date }
+const {date} = Astro.props;
 ---
-
-<time datetime={date.toISOString()}>
-	{
-		date.toLocaleDateString(localeTag, {
-			year: 'numeric',
-			month: 'short',
-			day: 'numeric',
-		})
-	}
-</time>
+<time datetime={date.toISOString()}>{date.toLocaleDateString('en-GB', {dateStyle:'long', timeZone:'UTC'})}</time>
