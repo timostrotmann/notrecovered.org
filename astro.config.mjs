@@ -5,7 +5,7 @@ import { defineConfig } from 'astro/config';
 import tailwindcss from '@tailwindcss/vite';
 
 // Static redirects keep bookmarks from the former bilingual site working on GitHub Pages.
-const oldPaths = ['', 'network', 'contact', 'privacy-policy', 'legal-notice', 'blog', 'blog/new-website-announcement'];
+const oldPaths = ['', 'network', 'contact', 'privacy-policy', 'legal-notice', 'blog/new-website-announcement'];
 const redirects = Object.fromEntries(['en','de'].flatMap(lang =>
   oldPaths.map(path => [`/${lang}${path ? '/' + path : ''}`, path ? `/${path}/` : '/'])
 ));
