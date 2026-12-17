@@ -13,4 +13,6 @@ Operationally, we needed a simpler, more reliable platform that is easier to mai
 
 This website is also fully open source. We believe transparency and community collaboration make our work stronger. If you want to contribute improvements, fix issues, or help translate content, we welcome you to join in. Your skills can help make this platform better for everyone who depends on it.
 
+You can find the project on GitHub here: https://github.com/timostrotmann/notrecovered.org
+
 Thank you for supporting Not Recovered.
