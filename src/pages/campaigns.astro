@@ -1,12 +1,13 @@
 ---
 import { ArrowRight, ArrowUpRight, MapPin } from 'lucide-astro';
 import SiteLayout from '../layouts/SiteLayout.astro';
+import { SITE_TITLE } from '../consts';
 import { protests } from '../data/campaigns';
 
 const ticker = [...protests].sort((a, b) => b.date.localeCompare(a.date));
 const dateFormat = new Intl.DateTimeFormat('en-GB', { dateStyle: 'medium', timeZone: 'UTC' });
 ---
-<SiteLayout title="Protest ticker | Campaigns | NOT Recovered" description="Follow ME/CFS protests, vigils and petitions around the world, with reports from local media and organisers.">
+<SiteLayout title={`Protest ticker | Campaigns | ${SITE_TITLE}`} description="Follow ME/CFS protests, vigils and petitions around the world, with reports from local media and organisers.">
   <main id="content" tabindex="-1" class="wrap">
     <div class="page-intro">
       <p class="eyebrow">Campaigns</p>

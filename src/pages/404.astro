@@ -1,8 +1,9 @@
 ---
 import SiteLayout from '../layouts/SiteLayout.astro';
+import { SITE_TITLE } from '../consts';
 import { ArrowRight } from 'lucide-astro';
 ---
-<SiteLayout title="Page not found | NOT Recovered" description="This page could not be found.">
+<SiteLayout title={`Page not found | ${SITE_TITLE}`} description="This page could not be found.">
   <main id="content" tabindex="-1" class="wrap section">
     <p class="eyebrow">404</p>
     <h1 class="page-title">Page not found.</h1>

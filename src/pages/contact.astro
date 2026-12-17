@@ -1,8 +1,9 @@
 ---
 import SiteLayout from '../layouts/SiteLayout.astro';
+import { SITE_TITLE } from '../consts';
 import { ArrowRight } from 'lucide-astro';
 ---
-<SiteLayout title="Join Us | NOT Recovered" description="Join the movement, start a group, or share a campaign or resource.">
+<SiteLayout title={`Join Us | ${SITE_TITLE}`} description="Join the movement, start a group, or share a campaign or resource.">
   <main id="content" tabindex="-1" class="wrap section split">
     <div>
       <p class="eyebrow">Join us</p>

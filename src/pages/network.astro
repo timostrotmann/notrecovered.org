@@ -1,10 +1,11 @@
 ---
 import SiteLayout from '../layouts/SiteLayout.astro';
+import { SITE_TITLE } from '../consts';
 import { ArrowUpRight, ArrowRight } from 'lucide-astro';
 import { regions, organisations } from '../data/network';
 const countries = [...new Set(organisations.flatMap(group => group.country ? [group.country] : []))];
 ---
-<SiteLayout title="Global Network | NOT Recovered" description="Find ME/CFS advocacy groups and organisations by country or region.">
+<SiteLayout title={`Global Network | ${SITE_TITLE}`} description="Find ME/CFS advocacy groups and organisations by country or region.">
   <main id="content" tabindex="-1">
     <section class="wrap page-intro">
       <p class="eyebrow">Global network</p>

@@ -13,7 +13,7 @@ import { ArrowRight, ArrowUpRight } from 'lucide-astro';
           sizes="(max-width: 760px) 118vw, (max-width: 1520px) 68vw, 1030px"
           alt="" width="960" height="960" fetchpriority="high" />
         <div class="statement">
-          <p class="eyebrow">NOT Recovered</p>
+          <p class="eyebrow">{SITE_TITLE}</p>
           <h1>The silence<br/>ends with us.</h1>
           <p class="tagline">One global movement. A shared purpose.</p>
           <p class="intro">{SITE_DESCRIPTION}</p>
@@ -56,7 +56,7 @@ import { ArrowRight, ArrowUpRight } from 'lucide-astro';
     mask-image:linear-gradient(to right,transparent,#000 17%),linear-gradient(to bottom,#000 58%,transparent 87%);
     mask-composite:intersect;
   }
-  .hero .eyebrow {letter-spacing:.18em; font-size:.86rem}
+  .hero .eyebrow {text-transform:none; letter-spacing:.18em; font-size:.86rem}
   h1 {margin:1.55rem 0 2.45rem; font-size:clamp(4rem,7.15vw,6.95rem); font-weight:760; line-height:.99; letter-spacing:-.055em}
   .tagline {font-size:clamp(1.15rem,1.63vw,1.58rem); letter-spacing:-.033em; font-weight:620}
   .intro {color:#c8c8c8; max-width:32em; margin-top:.8rem; font-size:clamp(1rem,1.32vw,1.22rem); line-height:1.6; letter-spacing:-.01em}
