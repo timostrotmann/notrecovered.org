@@ -9,6 +9,22 @@ type Protest = {
 
 export const protests: Protest[] = [
   {
+    date: '2026-12-18',
+    location: 'United States (online)',
+    title: 'MEAction invites people to share holiday pacing stories',
+    summary: 'Share a short post about navigating the holidays with ME/CFS or Long COVID as part of Pace to the Capitol, ahead of the May 12, 2027 demonstration in Washington, D.C.',
+    source: '#MEAction',
+    url: 'https://www.meaction.net/post/how-do-you-pace-through-the-holidays',
+  },
+  {
+    date: '2026-12-04',
+    location: 'Canada (online)',
+    title: 'Petition calls for dedicated ME/CFS research funding in Canada',
+    summary: 'The petition asks for at least CAD $30 million a year for ME/CFS research and related work, including clinical trials, national data collection and clinician education. Canadian citizens and residents can sign until April 3, 2027.',
+    source: 'House of Commons of Canada',
+    url: 'https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8004',
+  },
+  {
     date: '2026-12-17',
     location: 'Vienna, Austria',
     title: 'Candlelight rally backs ME/CFS petition',
