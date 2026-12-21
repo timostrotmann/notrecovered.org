@@ -9,6 +9,38 @@ type Protest = {
 
 export const protests: Protest[] = [
   {
+    date: '2026-12-02',
+    location: 'Switzerland (online)',
+    title: 'Swiss auction raises funds for ME/CFS research',
+    summary: 'ME/CFS Verein Schweiz is auctioning items that people with ME/CFS can no longer use. Each item comes with a story about what the illness has changed. The campaign runs through December 22.',
+    source: 'ME/CFS Verein Schweiz',
+    url: 'https://www.mecfs.ch/verzweiflungsaktion-2026',
+  },
+  {
+    date: '2026-12-14',
+    location: 'Zurich, Switzerland',
+    title: 'Zurich letter campaign asks patients to share their experiences',
+    summary: 'People with ME/CFS or Long COVID and their families can write to Zurich’s cantonal physician to help inform a report on gaps in care.',
+    source: 'ME/CFS Verein Schweiz',
+    url: 'https://www.mecfs.ch/blog/briefaktion-im-kanton-zuerich',
+  },
+  {
+    date: '2026-12-08',
+    location: 'North Rhine-Westphalia, Germany (online)',
+    title: 'Petition calls for better ME/CFS care in North Rhine-Westphalia',
+    summary: 'Sign by June 7, 2027 to call for an independent review of care gaps and a plan that includes housebound patients.',
+    source: 'OpenPetition / The Chronically Adventure',
+    url: 'https://www.openpetition.de/petition/online/me-cfs-in-nrw-warten-ist-keine-versorgung',
+  },
+  {
+    date: '2026-11-12',
+    location: 'United Kingdom (online)',
+    title: 'UK petition calls for an ME/CFS Act',
+    summary: 'It asks for a funded national strategy for biomedical research. British citizens and UK residents can sign until May 12, 2027.',
+    source: 'UK Parliament',
+    url: 'https://petition.parliament.uk/petitions/785249',
+  },
+  {
     date: '2026-12-17',
     location: 'United States (online)',
     title: 'MEAction invites people to share holiday pacing stories',
