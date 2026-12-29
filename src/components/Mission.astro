@@ -1,10 +1,10 @@
 ---
 import { Image } from 'astro:assets';
-import protest from '../assets/og-default.jpg';
+import protest from '../assets/mission-protest.png';
 ---
 <section class="wrap section split mission" id="mission">
   <div class="picture">
-    <Image src={protest} alt="Protesters holding signs calling for research and an end to silence."
+    <Image src={protest} alt="A woman raises her fist among protesters holding signs that read “Enough!”, “No more silence” and “Fund research”."
       widths={[480, 768, 1080]} sizes="(max-width:880px) 90vw, 42vw" loading="lazy" />
   </div>
   <div>
@@ -19,10 +19,9 @@ import protest from '../assets/og-default.jpg';
   </div>
 </section>
 <style>
-  .mission {align-items:stretch}
   .copy {margin-top:1.6rem}
-  .picture {position:relative}
-  .picture img {position:absolute; width:100%; height:100%; object-fit:cover; object-position:45% center; filter:grayscale(1) contrast(1.1)}
+  .picture {position:relative; aspect-ratio:5/4}
+  .picture img {position:absolute; width:100%; height:100%; object-fit:cover; object-position:center 25%}
   .picture::after {content:""; position:absolute; top:-.85rem; right:-1.6rem; transform:rotate(12deg); width:29%; height:2.8rem; background:rgb(var(--black)); clip-path:polygon(0 0,100% 0,98% 20%,100% 33%,99% 64%,100% 80%,98% 100%,0 100%,1% 73%,0 52%,2% 37%)}
   @media(max-width:55rem){
     .picture {aspect-ratio:1.48}
