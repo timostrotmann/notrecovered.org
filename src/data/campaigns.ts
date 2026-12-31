@@ -9,6 +9,30 @@ type Protest = {
 
 export const protests: Protest[] = [
   {
+    date: '2027-05-15',
+    location: 'Cologne, Germany',
+    title: 'ME/CFS rally and lie-in at Cologne Cathedral',
+    summary: 'Join Cologne’s ME/CFS rally on 15 May 2027 at 1 pm on Roncalliplatz. The lie-in starts at 2 pm.',
+    source: '#LiegendDemo Köln (GoFundMe)',
+    url: 'https://www.gofundme.com/f/liegenddemo-koln-15-mai-2027',
+  },
+  {
+    date: '2027-05-09',
+    location: 'Essen, Germany',
+    title: 'Essen seeks volunteers to protest on behalf of patients',
+    summary: 'Join the ME/CFS lie-in in Essen on 9 May 2027 for someone too ill to attend.',
+    source: '#LiegendDemo Essen (GoFundMe)',
+    url: 'https://www.gofundme.com/f/liegenddemo-essen-2027',
+  },
+  {
+    date: '2025-12-08',
+    location: 'France (online)',
+    title: 'French petition calls for a national ME/CFS institute',
+    summary: 'Sign the petition for a French national institute for ME/CFS and other post-infectious conditions by 19 June 2029.',
+    source: 'Assemblée nationale',
+    url: 'https://petitions.assemblee-nationale.fr/initiatives/i-4853',
+  },
+  {
     date: '2026-12-02',
     location: 'Switzerland (online)',
     title: 'Swiss auction raises funds for ME/CFS research',
