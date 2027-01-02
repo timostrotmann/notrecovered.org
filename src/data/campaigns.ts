@@ -9,6 +9,22 @@ type Protest = {
 
 export const protests: Protest[] = [
   {
+    date: '2027-01-24',
+    location: 'Aachen, Germany',
+    title: 'AChoirJoy sings for ME/CFS research at the Marienkapelle',
+    summary: 'Join AChoirJoy’s free benefit concert in Aachen on 24 January at 4:30 pm CET or donate online to support ME/CFS research.',
+    source: 'AChoirJoy Aachen (betterplace.org)',
+    url: 'https://www.betterplace.org/de/fundraising-events/58357-achoirjoy-benefizkonzert-fuer-me-cfs-forschung',
+  },
+  {
+    date: '2027-01-02',
+    location: 'Bruck an der Mur, Austria',
+    title: 'Football legends play for ME/CFS awareness',
+    summary: 'Watch 12 teams of football legends raise awareness for ME/CFS in Bruck an der Mur or online on 2 January at 11 am CET.',
+    source: 'ME/CFS Awareness Hallencup',
+    url: 'https://mecfshallencup.at/',
+  },
+  {
     date: '2027-05-15',
     location: 'Cologne, Germany',
     title: 'ME/CFS rally and lie-in at Cologne Cathedral',
